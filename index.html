@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>माऊली फूड ट्रेडर्स | Mauli Food Traders – Wholesale Grocery, Katraj Pune</title>
+<meta name="description" content="Mauli Food Traders, Katraj Pune: wholesale rice, atta, dals, oil and ghee with free home delivery on complete grocery lists. Order on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config={theme:{extend:{colors:{forest:{DEFAULT:'#0f4d3a',dark:'#093526',light:'#e3efe8'},saffron:{DEFAULT:'#f2a01d',dark:'#b87400',light:'#fdf0d5'},ink:'#1c2a24'}}}};
+</script>
+<style>
+:root{--forest:#0f4d3a;--saffron:#f2a01d}
+html{scroll-behavior:smooth}
+body{font-family:'Plus Jakarta Sans','Noto Sans Devanagari',sans-serif;background:#faf9f6;color:#1c2a24;-webkit-tap-highlight-color:transparent}
+.glass{background:rgba(250,249,246,.78);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(15,77,58,.1)}
+.card{background:#fff;border-radius:20px;box-shadow:0 1px 2px rgba(15,77,58,.06),0 8px 24px -12px rgba(15,77,58,.18);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 2px 4px rgba(15,77,58,.08),0 16px 32px -14px rgba(15,77,58,.28)}
+.pill{border:1.5px solid #d8e3dc;border-radius:999px;padding:3px 10px;font-size:12px;font-weight:600;background:#fff;transition:all .15s;cursor:pointer}
+.pill.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.chip{border:1.5px solid #cfdcd4;border-radius:999px;padding:7px 16px;font-weight:600;font-size:14px;white-space:nowrap;background:#fff;cursor:pointer;transition:all .15s}
+.chip.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;padding:10px 20px;transition:transform .15s,background .15s;cursor:pointer}
+.btn:active{transform:scale(.96)}
+.btn-green{background:var(--forest);color:#fff}.btn-green:hover{background:#093526}
+.btn-saffron{background:var(--saffron);color:#1c2a24}.btn-saffron:hover{background:#e29200}
+.btn-wa{background:#25d366;color:#fff}.btn-wa:hover{background:#1ebe5b}
+.stepper{display:inline-flex;align-items:center;background:var(--forest);color:#fff;border-radius:999px;overflow:hidden}
+.stepper button{width:32px;height:32px;font-size:18px;font-weight:700;cursor:pointer}
+.stepper button:hover{background:#093526}
+.stepper span{min-width:26px;text-align:center;font-weight:700;font-size:14px}
+.emoji{width:64px;height:64px;border-radius:18px;display:grid;place-items:center;font-size:34px}
+.paper{background:#fffdf5 repeating-linear-gradient(transparent 0 31px,#cfe0d6 31px 32px);background-position:0 12px;border-radius:6px;box-shadow:0 18px 36px -16px rgba(0,0,0,.45);transform:rotate(-2.2deg);position:relative;padding:14px 20px 8px 54px;font-family:'Kalam','Noto Sans Devanagari',cursive;font-size:19px;line-height:32px;color:#27427a}
+.paper::before{content:"";position:absolute;left:38px;top:0;bottom:0;width:2px;background:#e8a0a0}
+.paper::after{content:"";position:absolute;left:12px;top:22px;width:14px;height:14px;border-radius:50%;background:#faf9f6;box-shadow:0 64px 0 #faf9f6,0 128px 0 #faf9f6,inset 0 1px 3px rgba(0,0,0,.3)}
+.overlay{position:fixed;inset:0;background:rgba(10,30,22,.5);opacity:0;pointer-events:none;transition:opacity .25s;z-index:60}
+.overlay.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;z-index:70;background:#faf9f6;display:flex;flex-direction:column;transition:transform .3s cubic-bezier(.2,.8,.2,1);left:0;right:0;bottom:0;max-height:90vh;border-radius:24px 24px 0 0;transform:translateY(105%);box-shadow:0 -10px 40px rgba(0,0,0,.25)}
+.drawer.open{transform:none}
+@media(min-width:768px){.drawer{left:auto;top:0;bottom:0;width:430px;max-height:none;border-radius:0;transform:translateX(105%)}}
+.field{width:100%;border:1.5px solid #d8e3dc;border-radius:12px;padding:9px 12px;font-size:14px;background:#fff;outline:none}
+.field:focus{border-color:var(--forest);box-shadow:0 0 0 3px rgba(15,77,58,.12)}
+.bump{animation:bump .35s}
+@keyframes bump{40%{transform:scale(1.35)}}
+.hide-scroll::-webkit-scrollbar{display:none}.hide-scroll{scrollbar-width:none}
+:focus-visible{outline:3px solid var(--saffron);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<header class="glass sticky top-0 z-50">
+  <div class="max-w-[1200px] mx-auto px-4 h-16 flex items-center gap-3">
+    <a href="#top" class="flex items-center gap-2 min-w-0">
+      <span class="w-10 h-10 rounded-xl bg-forest text-saffron grid place-items-center text-xl shrink-0">🌾</span>
+      <span class="leading-tight min-w-0"><b class="block text-[15px] md:text-lg truncate" data-i18n="shop"></b><small class="hidden sm:block text-[11px] text-forest/70" data-i18n="tag"></small></span>
+    </a>
+    <div class="ml-auto flex items-center gap-2">
+      <div id="langs" class="flex bg-forest-light rounded-full p-1 text-[13px] font-bold" role="group" aria-label="Language">
+        <button data-lang="hi" class="px-3 py-1 rounded-full">हिंदी</button>
+        <button data-lang="en" class="px-3 py-1 rounded-full">EN</button>
+        <button data-lang="mr" class="px-3 py-1 rounded-full">मराठी</button>
+      </div>
+      <button id="openCart" class="relative btn btn-green !p-0 w-11 h-11" aria-label="Cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6 5 3H2"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg>
+        <span id="cartCount" class="absolute -top-1 -right-1 min-w-[20px] h-5 px-1 rounded-full bg-saffron text-ink text-xs font-extrabold grid place-items-center">0</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="max-w-[1200px] mx-auto px-4 pt-8 pb-6 md:pt-14 grid md:grid-cols-2 gap-8 items-center">
+    <div>
+      <p class="inline-block bg-saffron-light text-saffron-dark font-bold text-sm rounded-full px-3 py-1 mb-4" data-i18n="heroBadge"></p>
+      <h1 class="text-4xl md:text-5xl font-extrabold leading-[1.2] text-forest" data-i18n="shop"></h1>
+      <p class="mt-4 text-lg text-ink/80 max-w-md" data-i18n="heroSub"></p>
+      <p class="mt-3 text-sm text-ink/60 flex gap-2 max-w-md"><span>📍</span><span data-i18n="addr"></span></p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        <a href="#catalog" class="btn btn-green" data-i18n="browse"></a>
+        <a class="btn btn-wa wa-link" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="" width="22" height="22"><span data-i18n="waChat"></span></a>
+      </div>
+    </div>
+    <!-- Handwritten list: the USP -->
+    <div id="quicklist" class="bg-forest rounded-[28px] p-6 md:p-8 relative overflow-hidden">
+      <div class="absolute -right-10 -top-10 w-40 h-40 rounded-full bg-saffron/20"></div>
+      <div class="paper max-w-sm mx-auto mb-6" aria-hidden="true">
+        <div data-i18n="sample1"></div><div data-i18n="sample2"></div><div data-i18n="sample3"></div><div data-i18n="sample4"></div>
+      </div>
+      <h2 class="text-white text-xl font-extrabold" data-i18n="listTitle"></h2>
+      <p class="text-white/80 text-sm mt-1 mb-4" data-i18n="listSub"></p>
+      <a class="btn btn-wa wa-photo" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="" width="22" height="22"><span data-i18n="listBtn"></span></a>
+    </div>
+  </section>
+
+  <!-- Trust strip -->
+  <section class="max-w-[1200px] mx-auto px-4 py-4">
+    <h2 class="sr-only" data-i18n="whyTitle"></h2>
+    <div id="trust" class="grid grid-cols-2 md:grid-cols-4 gap-3"></div>
+  </section>
+
+  <!-- Combos -->
+  <section id="combos" class="max-w-[1200px] mx-auto px-4 py-8">
+    <h2 class="text-2xl md:text-3xl font-extrabold text-forest" data-i18n="comboTitle"></h2>
+    <p class="text-ink/70 mt-1 mb-5" data-i18n="comboSub"></p>
+    <div id="comboGrid" class="grid md:grid-cols-3 gap-4"></div>
+  </section>
+
+  <!-- Catalog -->
+  <section id="catalog" class="max-w-[1200px] mx-auto px-4 py-8">
+    <h2 class="text-2xl md:text-3xl font-extrabold text-forest mb-4" data-i18n="catTitle"></h2>
+    <div class="flex flex-col md:flex-row gap-3 md:items-center mb-5">
+      <input id="search" type="search" class="field md:max-w-xs !rounded-full !pl-4" autocomplete="off">
+      <div id="cats" class="flex gap-2 overflow-x-auto hide-scroll pb-1"></div>
+    </div>
+    <div id="grid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 md:gap-4"></div>
+    <p id="noRes" class="hidden text-center py-12 text-ink/60"></p>
+  </section>
+</main>
+
+<footer class="bg-forest-dark text-white/85 mt-10">
+  <div class="max-w-[1200px] mx-auto px-4 py-8 pb-28 text-sm space-y-2">
+    <b class="text-lg text-white block" data-i18n="shop"></b>
+    <p>📍 <span data-i18n="addr"></span></p>
+    <p class="text-white/60" data-i18n="priceNote"></p>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp -->
+<a class="wa-link fixed right-4 bottom-4 z-40 w-14 h-14 rounded-full bg-white shadow-xl grid place-items-center ring-2 ring-[#25d366] hover:scale-110 transition-transform" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp" width="38" height="38">
+</a>
+
+<!-- Cart -->
+<div id="overlay" class="overlay"></div>
+<aside id="drawer" class="drawer" role="dialog" aria-modal="true" aria-label="Cart">
+  <div class="flex items-center justify-between px-5 pt-5 pb-3">
+    <h2 class="text-xl font-extrabold text-forest" data-i18n="cart"></h2>
+    <button id="closeCart" class="w-9 h-9 rounded-full bg-forest-light text-forest font-bold" aria-label="Close">✕</button>
+  </div>
+  <div class="overflow-y-auto px-5 flex-1">
+    <div id="lines" class="divide-y divide-forest/10"></div>
+    <div id="summary" class="mt-4"></div>
+    <div id="details" class="mt-4 space-y-2 pb-4">
+      <input id="cName" class="field" autocomplete="name">
+      <input id="cPhone" class="field" type="tel" inputmode="tel" autocomplete="tel">
+      <textarea id="cAddr" class="field" rows="2"></textarea>
+    </div>
+  </div>
+  <div class="p-4 border-t border-forest/10 bg-white">
+    <a id="orderBtn" class="btn btn-wa w-full !py-3.5 text-base" target="_blank" rel="noopener noreferrer"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="" width="24" height="24"><span data-i18n="order"></span></a>
+  </div>
+</aside>
+
+<script>
+const WHATSAPP_NUMBER = "919876543210"; // ← replace with the shop's WhatsApp number (country code + number, no + or spaces)
+const FREE_DELIVERY_MIN = 1500;          // ₹ — free home delivery above this order value
+
+const T = {
+hi:{shop:"माऊली फूड ट्रेडर्स",tag:"होलसेल किराना • कात्रज, पुणे",heroBadge:"होलसेल भाव • रोज़ ताज़ा माल",heroSub:"चावल, आटा, दाल, तेल और घी – सीधे होलसेल रेट पर। पूरी किराना लिस्ट पर घर तक मुफ़्त डिलीवरी।",addr:"शकुन हाइट्स, विवा सरोवर सोसायटी के सामने, जंभुलवाडी रोड, कात्रज, पुणे",browse:"सामान देखें",waChat:"WhatsApp पर बात करें",
+sample1:"तूर दाल – 5 kg",sample2:"आटा – 10 kg",sample3:"सनफ्लावर तेल – 5 L",sample4:"शक्कर – 5 kg",
+listTitle:"हाथ से लिखी लिस्ट की फोटो भेजें",listSub:"पूरी किराना लिस्ट पर घर तक मुफ़्त डिलीवरी। लिस्ट लिखें, फोटो खींचें, WhatsApp करें – बाक़ी हम संभालेंगे।",listBtn:"लिस्ट की फोटो भेजें",
+whyTitle:"हमसे क्यों खरीदें",t1:"होलसेल रेट",t1s:"बाज़ार से कम भाव",t2:"साफ़ किया ताज़ा अनाज",t2s:"छना और चुना हुआ",t3:"मुफ़्त होम डिलीवरी",t3s:"पूरी लिस्ट पर",t4:"उसी दिन पुणे डिलीवरी",t4s:"पुणे में कहीं भी",
+comboTitle:"मासिक राशन कॉम्बो",comboSub:"एक क्लिक में पूरे महीने का राशन कार्ट में।",catTitle:"होलसेल सामान",search:"सामान खोजें…",all:"सभी",grains:"अनाज",pulses:"दालें",oil:"तेल और घी",ess:"ज़रूरी सामान",
+add:"जोड़ें",addKit:"कार्ट में जोड़ें",save:"बचत",noRes:"कोई सामान नहीं मिला। दूसरा शब्द खोजें।",
+cart:"आपका कार्ट",empty:"कार्ट खाली है। सामान जोड़कर शुरू करें।",total:"कुल",items:"सामान",free:"🎉 मुफ़्त होम डिलीवरी मिलेगी!",more:"मुफ़्त डिलीवरी के लिए ₹{n} और जोड़ें",
+cName:"आपका नाम (वैकल्पिक)",cPhone:"फोन नंबर (वैकल्पिक)",cAddr:"फ्लैट / सोसायटी का पता (वैकल्पिक)",order:"WhatsApp पर ऑर्डर करें",
+priceNote:"भाव सांकेतिक हैं; बाज़ार के अनुसार बदल सकते हैं। अंतिम भाव WhatsApp पर पक्का होगा।",
+hello:"नमस्ते माऊली फूड ट्रेडर्स! 🙏 मुझे ऑर्डर देना है:",orderHead:"मेरा ऑर्डर",name:"नाम",phone:"फोन",address:"पता",delivery:"कृपया डिलीवरी की पुष्टि करें।",askPhoto:"नमस्ते माऊली फूड ट्रेडर्स! 🙏 मैं अपनी किराना लिस्ट की फोटो भेज रहा/रही हूँ।",askChat:"नमस्ते माऊली फूड ट्रेडर्स! 🙏 मुझे कुछ जानकारी चाहिए।"},
+en:{shop:"Mauli Food Traders",tag:"Wholesale grocery • Katraj, Pune",heroBadge:"Wholesale rates • Fresh stock daily",heroSub:"Rice, atta, dals, oil and ghee at true wholesale rates. Free home delivery on your complete grocery list.",addr:"Shakun Heights, Opp. Viva Sarovar Society, Jambhulwadi Road, Katraj, Pune",browse:"Browse products",waChat:"Chat on WhatsApp",
+sample1:"Toor dal – 5 kg",sample2:"Atta – 10 kg",sample3:"Sunflower oil – 5 L",sample4:"Sugar – 5 kg",
+listTitle:"Send a photo of your handwritten list",listSub:"Free home delivery on your complete grocery list. Write it, snap it, send it on WhatsApp – we handle the rest.",listBtn:"Send list photo",
+whyTitle:"Why shop with us",t1:"Wholesale rates",t1s:"Below market price",t2:"Fresh cleaned grains",t2s:"Sieved and hand-checked",t3:"Free home delivery",t3s:"On complete lists",t4:"Same-day Pune delivery",t4s:"Anywhere in Pune",
+comboTitle:"Monthly ration packs",comboSub:"A full month of groceries in your cart with one tap.",catTitle:"Wholesale catalog",search:"Search products…",all:"All",grains:"Grains",pulses:"Dals & Pulses",oil:"Oil & Ghee",ess:"Essentials",
+add:"Add",addKit:"Add to cart",save:"Save",noRes:"No products found. Try another word.",
+cart:"Your cart",empty:"Your cart is empty. Add items to get started.",total:"Total",items:"Items",free:"🎉 You get free home delivery!",more:"Add ₹{n} more for free delivery",
+cName:"Your name (optional)",cPhone:"Phone number (optional)",cAddr:"Flat / Society address (optional)",order:"Order on WhatsApp",
+priceNote:"Prices are indicative and may change with the market. Final rates are confirmed on WhatsApp.",
+hello:"Hello Mauli Food Traders! 🙏 I'd like to place an order:",orderHead:"My order",name:"Name",phone:"Phone",address:"Address",delivery:"Please confirm delivery.",askPhoto:"Hello Mauli Food Traders! 🙏 I'm sending a photo of my grocery list.",askChat:"Hello Mauli Food Traders! 🙏 I have a question."},
+mr:{shop:"माऊली फूड ट्रेडर्स",tag:"होलसेल किराणा • कात्रज, पुणे",heroBadge:"होलसेल दर • रोज ताजा माल",heroSub:"तांदूळ, पीठ, डाळी, तेल आणि तूप – थेट होलसेल दरात. संपूर्ण किराणा यादीवर घरपोच मोफत डिलिव्हरी.",addr:"शकुन हाईट्स, विवा सरोवर सोसायटीसमोर, जांभुळवाडी रोड, कात्रज, पुणे",browse:"वस्तू पहा",waChat:"WhatsApp वर बोला",
+sample1:"तूर डाळ – 5 kg",sample2:"गव्हाचे पीठ – 10 kg",sample3:"सूर्यफूल तेल – 5 L",sample4:"साखर – 5 kg",
+listTitle:"हाताने लिहिलेल्या यादीचा फोटो पाठवा",listSub:"संपूर्ण किराणा यादीवर घरपोच मोफत डिलिव्हरी. यादी लिहा, फोटो काढा, WhatsApp करा – बाकी आम्ही बघतो.",listBtn:"यादीचा फोटो पाठवा",
+whyTitle:"आमच्याकडून का खरेदी करावी",t1:"होलसेल दर",t1s:"बाजारापेक्षा कमी भाव",t2:"स्वच्छ ताजे धान्य",t2s:"निवडलेले आणि चाळलेले",t3:"मोफत होम डिलिव्हरी",t3s:"संपूर्ण यादीवर",t4:"त्याच दिवशी पुणे डिलिव्हरी",t4s:"पुण्यात कुठेही",
+comboTitle:"मासिक रेशन कॉम्बो",comboSub:"एका क्लिकमध्ये महिनाभराचे रेशन कार्टमध्ये.",catTitle:"होलसेल वस्तू",search:"वस्तू शोधा…",all:"सर्व",grains:"धान्य",pulses:"डाळी",oil:"तेल आणि तूप",ess:"आवश्यक वस्तू",
+add:"जोडा",addKit:"कार्टमध्ये जोडा",save:"बचत",noRes:"वस्तू सापडली नाही. दुसरा शब्द शोधा.",
+cart:"तुमचे कार्ट",empty:"कार्ट रिकामे आहे. वस्तू जोडून सुरुवात करा.",total:"एकूण",items:"वस्तू",free:"🎉 तुम्हाला मोफत होम डिलिव्हरी मिळेल!",more:"मोफत डिलिव्हरीसाठी ₹{n} आणखी जोडा",
+cName:"तुमचे नाव (ऐच्छिक)",cPhone:"फोन नंबर (ऐच्छिक)",cAddr:"फ्लॅट / सोसायटी पत्ता (ऐच्छिक)",order:"WhatsApp वर ऑर्डर करा",
+priceNote:"दर अंदाजे आहेत आणि बाजारानुसार बदलू शकतात. अंतिम दर WhatsApp वर निश्चित होतील.",
+hello:"नमस्कार माऊली फूड ट्रेडर्स! 🙏 मला ऑर्डर द्यायची आहे:",orderHead:"माझी ऑर्डर",name:"नाव",phone:"फोन",address:"पत्ता",delivery:"कृपया डिलिव्हरीची खात्री करा.",askPhoto:"नमस्कार माऊली फूड ट्रेडर्स! 🙏 मी माझ्या किराणा यादीचा फोटो पाठवत आहे.",askChat:"नमस्कार माऊली फूड ट्रेडर्स! 🙏 मला माहिती हवी आहे."}
+};
+
+// [id, category, emoji, hi, en, mr, [[label, price], ...]]  (prices in ₹ – edit freely)
+const PRODUCTS = [
+["basmati","grains","🍚","बासमती चावल","Basmati Rice","बासमती तांदूळ",[["1kg",95],["5kg",465],["10kg",920]]],
+["atta","grains","🌾","गेहूं आटा","Wheat Atta","गव्हाचे पीठ",[["1kg",45],["5kg",215],["10kg",420]]],
+["poha","grains","🥣","पोहा","Poha","पोहे",[["500g",32],["1kg",58],["5kg",280]]],
+["sooji","grains","🥄","सूजी (रवा)","Rava (Sooji)","रवा",[["500g",28],["1kg",52],["5kg",245]]],
+["toor","pulses","🫘","तूर दाल","Toor Dal","तूर डाळ",[["500g",80],["1kg",155],["5kg",755]]],
+["moong","pulses","🫘","मूंग दाल","Moong Dal","मूग डाळ",[["500g",60],["1kg",115],["5kg",560]]],
+["chana","pulses","🫘","चना दाल","Chana Dal","हरभरा डाळ",[["1kg",98],["5kg",475],["10kg",940]]],
+["masoor","pulses","🫘","मसूर दाल","Masoor Dal","मसूर डाळ",[["1kg",92],["5kg",445],["10kg",880]]],
+["sunflower","oil","🌻","सनफ्लावर तेल","Sunflower Oil","सूर्यफूल तेल",[["1L",135],["5L",660],["15L",1960]]],
+["groundnut","oil","🥜","मूंगफली तेल","Groundnut Oil","शेंगदाणा तेल",[["1L",185],["5L",900]]],
+["ghee","oil","🧈","शुद्ध घी","Pure Ghee","शुद्ध तूप",[["500ml",330],["1L",640],["5L",3100]]],
+["sugar","ess","🍬","चीनी","Sugar","साखर",[["1kg",44],["5kg",215],["10kg",425]]],
+["salt","ess","🧂","आयोडीन नमक","Iodised Salt","आयोडीनयुक्त मीठ",[["1kg",22],["5kg",100]]],
+["tea","ess","🍵","चाय पत्ती","Tea Powder","चहा पावडर",[["250g",95],["500g",185],["1kg",360]]],
+["jaggery","ess","🍯","गुड़","Jaggery","गूळ",[["1kg",60],["5kg",290]]],
+["besan","ess","🌼","बेसन","Besan","बेसन",[["500g",45],["1kg",85],["5kg",410]]]
+];
+const COMBOS = [
+{id:"family",emoji:"🏠",price:2499,mrp:2780,hi:"फैमिली मंथली राशन किट",en:"Family Monthly Ration Kit",mr:"फॅमिली मासिक रेशन किट",
+ d:{hi:"आटा 10kg • चावल 5kg • तूर दाल 2kg • मूंग दाल 1kg • तेल 5L • चीनी 5kg • नमक 1kg • चाय 250g",en:"Atta 10kg • Rice 5kg • Toor dal 2kg • Moong dal 1kg • Oil 5L • Sugar 5kg • Salt 1kg • Tea 250g",mr:"पीठ 10kg • तांदूळ 5kg • तूर डाळ 2kg • मूग डाळ 1kg • तेल 5L • साखर 5kg • मीठ 1kg • चहा 250g"}},
+{id:"small",emoji:"🧺",price:1499,mrp:1660,hi:"छोटा परिवार किट",en:"Small Family Kit",mr:"लहान कुटुंब किट",
+ d:{hi:"आटा 5kg • चावल 5kg • तूर दाल 1kg • तेल 2L • चीनी 2kg • नमक 1kg",en:"Atta 5kg • Rice 5kg • Toor dal 1kg • Oil 2L • Sugar 2kg • Salt 1kg",mr:"पीठ 5kg • तांदूळ 5kg • तूर डाळ 1kg • तेल 2L • साखर 2kg • मीठ 1kg"}},
+{id:"bulk",emoji:"🍽️",price:5999,mrp:6650,hi:"मेस / होटल बल्क पैक",en:"Mess & Hotel Bulk Pack",mr:"मेस / हॉटेल बल्क पॅक",
+ d:{hi:"आटा 25kg • चावल 25kg • दालें 10kg • तेल 15L • चीनी 10kg • बेसन 5kg",en:"Atta 25kg • Rice 25kg • Dals 10kg • Oil 15L • Sugar 10kg • Besan 5kg",mr:"पीठ 25kg • तांदूळ 25kg • डाळी 10kg • तेल 15L • साखर 10kg • बेसन 5kg"}}
+];
+const CAT_BG = {grains:"#fdf0d5",pulses:"#fbe4d4",oil:"#fff3b8",ess:"#e3efe8"};
+const CATS = ["all","grains","pulses","oil","ess"];
+
+// ---------- state ----------
+const $ = s => document.querySelector(s);
+const store = {
+  get(k,d){ try{ const v=localStorage.getItem(k); return v?JSON.parse(v):d; }catch(e){ return d; } },
+  set(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+};
+let lang = store.get("mft_lang","hi"); if(!T[lang]) lang="hi";
+let cat = "all", query = "";
+let cart = store.get("mft_cart",{});
+const sel = {};
+const t = k => T[lang][k];
+const rupee = n => "₹" + n.toLocaleString("en-IN");
+const pIdx = {hi:3,en:4,mr:5};
+const prod = id => PRODUCTS.find(p=>p[0]===id);
+const combo = id => COMBOS.find(c=>c.id===id);
+
+// ---------- cart helpers ----------
+function lineOf(key){
+  const [type,id,vi] = key.split(":");
+  if(type==="c"){ const c=combo(id); return c && {name:c[lang],sub:"",price:c.price,emoji:c.emoji}; }
+  const p=prod(id); if(!p) return null; const v=p[6][+vi]; if(!v) return null;
+  return {name:p[pIdx[lang]],sub:v[0],price:v[1],emoji:p[2]};
+}
+function cleanCart(){ Object.keys(cart).forEach(k=>{ if(!lineOf(k)||!(cart[k]>0)) delete cart[k]; }); }
+function change(key,d){
+  cart[key]=(cart[key]||0)+d;
+  if(cart[key]<=0) delete cart[key];
+  store.set("mft_cart",cart); renderAll();
+  if(d>0){ const b=$("#cartCount"); b.classList.remove("bump"); void b.offsetWidth; b.classList.add("bump"); }
+}
+function totals(){
+  let sum=0,count=0;
+  for(const k in cart){ const l=lineOf(k); if(l){ sum+=l.price*cart[k]; count+=cart[k]; } }
+  return {sum,count};
+}
+function buildMessage(){
+  const {sum}=totals(); const L=[t("hello"),"",`*${t("orderHead")}*`];
+  let i=1;
+  for(const k in cart){ const l=lineOf(k); L.push(`${i++}. ${l.name}${l.sub?" ("+l.sub+")":""} × ${cart[k]} = ${rupee(l.price*cart[k])}`); }
+  L.push("",`*${t("total")}: ${rupee(sum)}*`,"");
+  const n=$("#cName").value.trim(),p=$("#cPhone").value.trim(),a=$("#cAddr").value.trim();
+  if(n) L.push(`${t("name")}: ${n}`); if(p) L.push(`${t("phone")}: ${p}`); if(a) L.push(`${t("address")}: ${a}`);
+  L.push("",t("delivery")); return L.join("\n");
+}
+const waUrl = text => `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
+
+// ---------- rendering ----------
+function renderStatic(){
+  document.documentElement.lang = lang;
+  document.querySelectorAll("[data-i18n]").forEach(e=>e.textContent=t(e.dataset.i18n));
+  document.title = t("shop") + " | Katraj, Pune";
+  $("#search").placeholder=t("search"); $("#search").setAttribute("aria-label",t("search"));
+  $("#cName").placeholder=t("cName"); $("#cPhone").placeholder=t("cPhone"); $("#cAddr").placeholder=t("cAddr");
+  document.querySelectorAll("#langs button").forEach(b=>{
+    const on=b.dataset.lang===lang; b.className="px-3 py-1 rounded-full "+(on?"bg-forest text-white":"text-forest"); b.setAttribute("aria-pressed",on);
+  });
+  document.querySelectorAll(".wa-link").forEach(a=>a.href=waUrl(t("askChat")));
+  document.querySelectorAll(".wa-photo").forEach(a=>a.href=waUrl(t("askPhoto")));
+  $("#trust").innerHTML=[["💰","t1"],["🌾","t2"],["🚚","t3"],["⚡","t4"]].map(([e,k])=>
+    `<div class="card !rounded-2xl p-4 flex items-center gap-3 hover:!transform-none"><span class="text-2xl">${e}</span><div class="leading-tight"><b class="block text-sm">${t(k)}</b><small class="text-ink/60 text-xs">${t(k+"s")}</small></div></div>`).join("");
+  $("#cats").innerHTML=CATS.map(c=>`<button class="chip ${c===cat?"on":""}" data-cat="${c}">${t(c)}</button>`).join("");
+  $("#comboGrid").innerHTML=COMBOS.map(c=>{
+    const q=cart["c:"+c.id]||0;
+    return `<div class="card p-5 flex flex-col border-t-4 border-saffron">
+      <div class="flex items-center gap-3"><div class="emoji bg-saffron-light">${c.emoji}</div><div><h3 class="font-extrabold text-lg leading-snug">${c[lang]}</h3>
+      <span class="text-xs font-bold bg-forest-light text-forest rounded-full px-2 py-0.5">${t("save")} ${rupee(c.mrp-c.price)}</span></div></div>
+      <p class="text-sm text-ink/70 mt-3 flex-1">${c.d[lang]}</p>
+      <div class="flex items-center justify-between mt-4"><div><span class="text-2xl font-extrabold text-forest">${rupee(c.price)}</span> <s class="text-sm text-ink/40">${rupee(c.mrp)}</s></div>
+      ${q?stepper("c:"+c.id,q):`<button class="btn btn-saffron !py-2" data-act="add" data-key="c:${c.id}">${t("addKit")}</button>`}</div></div>`;
+  }).join("");
+}
+function stepper(key,q){
+  return `<div class="stepper"><button data-act="dec" data-key="${key}" aria-label="−">−</button><span>${q}</span><button data-act="inc" data-key="${key}" aria-label="+">+</button></div>`;
+}
+function renderGrid(){
+  const q=query.trim().toLowerCase();
+  const list=PRODUCTS.filter(p=>(cat==="all"||p[1]===cat)&&(!q||[p[3],p[4],p[5]].some(n=>n.toLowerCase().includes(q))));
+  $("#noRes").textContent=t("noRes"); $("#noRes").classList.toggle("hidden",list.length>0);
+  $("#grid").innerHTML=list.map(p=>{
+    const vi=sel[p[0]]||0, v=p[6][vi], key=`p:${p[0]}:${vi}`, qty=cart[key]||0;
+    return `<article class="card p-3 md:p-4 flex flex-col">
+      <div class="emoji" style="background:${CAT_BG[p[1]]}">${p[2]}</div>
+      <h3 class="font-bold mt-3 leading-snug min-h-[2.6em]">${p[pIdx[lang]]}</h3>
+      <div class="flex flex-wrap gap-1.5 my-2">${p[6].map((x,i)=>`<button class="pill ${i===vi?"on":""}" data-act="var" data-id="${p[0]}" data-vi="${i}">${x[0]}</button>`).join("")}</div>
+      <div class="mt-auto flex items-center justify-between gap-2 pt-1">
+        <span class="text-lg font-extrabold text-forest">${rupee(v[1])}</span>
+        ${qty?stepper(key,qty):`<button class="btn btn-green !py-1.5 !px-4 text-sm" data-act="add" data-key="${key}">${t("add")}</button>`}
+      </div></article>`;
+  }).join("");
+}
+function renderCart(){
+  cleanCart();
+  const {sum,count}=totals(), keys=Object.keys(cart);
+  $("#cartCount").textContent=count;
+  $("#lines").innerHTML = keys.length ? keys.map(k=>{
+    const l=lineOf(k);
+    return `<div class="py-3 flex items-center gap-3"><div class="emoji !w-11 !h-11 !text-2xl !rounded-xl bg-forest-light">${l.emoji}</div>
+      <div class="flex-1 min-w-0"><b class="block text-sm leading-snug">${l.name}</b><small class="text-ink/60">${l.sub?l.sub+" • ":""}${rupee(l.price)}</small></div>
+      <div class="text-right">${stepper(k,cart[k])}<div class="text-sm font-bold mt-1">${rupee(l.price*cart[k])}</div></div></div>`;
+  }).join("") : `<p class="text-center text-ink/60 py-10">${t("empty")}</p>`;
+  const left=FREE_DELIVERY_MIN-sum, pct=Math.min(100,Math.round(sum/FREE_DELIVERY_MIN*100));
+  $("#summary").innerHTML = keys.length ? `
+    <div class="card !rounded-2xl p-4 hover:!transform-none">
+      <div class="flex justify-between text-sm text-ink/70"><span>${t("items")}</span><span>${count}</span></div>
+      <div class="flex justify-between text-lg font-extrabold mt-1"><span>${t("total")}</span><span class="text-forest">${rupee(sum)}</span></div>
+      <div class="h-2 rounded-full bg-forest-light mt-3 overflow-hidden"><div class="h-full rounded-full bg-saffron transition-all" style="width:${pct}%"></div></div>
+      <p class="text-sm font-semibold mt-2 ${left<=0?"text-forest":"text-saffron-dark"}">${left<=0?t("free"):t("more").replace("{n}",left.toLocaleString("en-IN"))}</p>
+    </div>` : "";
+  $("#details").style.display = keys.length ? "" : "none";
+  const btn=$("#orderBtn");
+  if(keys.length){ btn.href=waUrl(buildMessage()); btn.removeAttribute("aria-disabled"); btn.style.opacity=1; }
+  else { btn.removeAttribute("href"); btn.setAttribute("aria-disabled","true"); btn.style.opacity=.45; }
+}
+function renderAll(){ renderStatic(); renderGrid(); renderCart(); }
+
+// ---------- events ----------
+document.addEventListener("click",e=>{
+  const lb=e.target.closest("[data-lang]");
+  if(lb){ lang=lb.dataset.lang; store.set("mft_lang",lang); renderAll(); return; }
+  const cb=e.target.closest("[data-cat]");
+  if(cb){ cat=cb.dataset.cat; renderStatic(); renderGrid(); return; }
+  const a=e.target.closest("[data-act]"); if(!a) return;
+  const act=a.dataset.act;
+  if(act==="var"){ sel[a.dataset.id]=+a.dataset.vi; renderGrid(); }
+  else if(act==="add"||act==="inc") change(a.dataset.key,1);
+  else if(act==="dec") change(a.dataset.key,-1);
+});
+$("#search").addEventListener("input",e=>{ query=e.target.value; renderGrid(); });
+["#cName","#cPhone","#cAddr"].forEach(s=>$(s).addEventListener("input",renderCart));
+$("#orderBtn").addEventListener("click",e=>{ if(!Object.keys(cart).length) e.preventDefault(); });
+const setCart = open => { $("#drawer").classList.toggle("open",open); $("#overlay").classList.toggle("open",open); document.body.style.overflow=open?"hidden":""; };
+$("#openCart").addEventListener("click",()=>setCart(true));
+$("#closeCart").addEventListener("click",()=>setCart(false));
+$("#overlay").addEventListener("click",()=>setCart(false));
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") setCart(false); });
+
+renderAll();
+</script>
+</body>
+</html>
